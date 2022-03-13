@@ -13,7 +13,7 @@ Welcome to the TMeet wiki!<br><br>
 * feature->develop->master 순으로 branch를 나눠서 관리한다.<br>
   (사용자에게 보여지는 건 release로 따로 관리한다.)<br>
 ### Pull request <hr>
-* 어느 브랜치에서 작업했는지 앞에 붙이고 뒤에는 커밋 메시지랑 양식 동일하게 한다.<br>
+* 어느 브랜치에서 작업했는지 앞에 붙이고 뒤에는 커밋 메시지와 양식 동일하게 한다.<br>
 * 업로드 한 사람 외에 다른 사람이 승인하는 방식으로 한다.<br>
 
 
